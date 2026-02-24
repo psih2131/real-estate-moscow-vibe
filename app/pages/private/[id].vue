@@ -5,7 +5,7 @@
   </div>
 </template>
 
-<script setup lang="ts">
+<script setup>
 const route = useRoute()
-const id = computed(() => route.params.id as string)
+const id = computed(() => route.params.id)
 </script>

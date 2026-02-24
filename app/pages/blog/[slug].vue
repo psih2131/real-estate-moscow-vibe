@@ -5,7 +5,7 @@
   </div>
 </template>
 
-<script setup lang="ts">
+<script setup>
 const route = useRoute()
-const slug = computed(() => route.params.slug as string)
+const slug = computed(() => route.params.slug)
 </script>

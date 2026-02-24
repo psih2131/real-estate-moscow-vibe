@@ -1,0 +1,118 @@
+.header-user {
+  position: relative;
+}
+
+.header-user__trigger {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 4px 8px 4px 4px;
+  border-radius: 24px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  transition: background 0.2s;
+  width: 100%;
+  text-align: left;
+  font-family: inherit;
+
+  &:hover {
+    background: $lightGrey1;
+  }
+}
+
+.header-user__avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.header-user__info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  min-width: 0;
+}
+
+.header-user__name {
+  font-size: 14px;
+  font-weight: 600;
+  color: $black1;
+  line-height: 1.2;
+}
+
+.header-user__email {
+  font-size: 12px;
+  color: $grey1;
+  line-height: 1.2;
+}
+
+.header-user__chevron {
+  color: $grey1;
+  display: flex;
+  flex-shrink: 0;
+  transition: transform 0.2s;
+
+  &--open {
+    transform: rotate(180deg);
+  }
+}
+
+.header-user__dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  min-width: 180px;
+  background: $white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+  border: 1px solid $lightGrey1;
+  z-index: 100;
+  overflow: hidden;
+}
+
+.header-user__nav {
+  display: flex;
+  flex-direction: column;
+  padding: 8px 0;
+}
+
+.header-user__link {
+  display: block;
+  padding: 10px 16px;
+  font-size: 14px;
+  color: $black1;
+  transition: background 0.2s;
+  text-decoration: none;
+  border: none;
+  background: none;
+  cursor: pointer;
+  width: 100%;
+  text-align: left;
+  font-family: inherit;
+
+  &:hover {
+    background: $lightGrey1;
+    color: $black1;
+  }
+
+  &--action {
+    border-top: 1px solid $lightGrey1;
+    margin-top: 4px;
+    padding-top: 12px;
+  }
+}
+
+// Transition для выпадающего меню
+.header-user-dropdown-enter-active,
+.header-user-dropdown-leave-active {
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+.header-user-dropdown-enter-from,
+.header-user-dropdown-leave-to {
+  opacity: 0;
+  transform: translateY(-4px);
+}

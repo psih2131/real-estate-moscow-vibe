@@ -5,6 +5,7 @@
       <slot />
     </main>
     <Footer />
+    <GlobalPreloader />
   </div>
 </template>
 
